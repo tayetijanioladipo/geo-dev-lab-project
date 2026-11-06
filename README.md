@@ -1,2 +1,2 @@
 # geodev-lab-project
-A repository that shows my geospatial work on accessibility, proximity, buffer and average distance  between schools in Kaduna South LGA, Kaduna, Nigeria.
+How accessible are schools in Kaduna South Local Government Area, Kaduna State, in terms of proximity, buffer-based coverage, and average distance between schools.
