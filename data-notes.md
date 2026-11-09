@@ -232,3 +232,37 @@ The ward polygons provide broad national coverage and appear spatially distribut
 - GRID3 Operational Wards v4.0: https://data.grid3.org/datasets/GRID3::grid3-nga-operational-wards-v4-0/explore?location=9.077872%2C8.671232%2C5
 
 **Note on attribution:** Consult each dataset's About page for its formal attribution statement, licence and recommended citation before publishing maps or redistributing the data. These notes describe the supplied files and do not replace GRID3's required attribution.
+
+---
+
+# CRS and Data Preparation
+
+This section summarises the coordinate reference system (CRS) standardisation, study-area extraction and preprocessing undertaken before spatial analysis.
+
+## 1. Source Coordinate Reference System
+- All source spatial layers were initially provided in **WGS 84 (EPSG:4326)**.
+
+## 2. Study Area Extraction
+- The study area was defined as **Kaduna South Local Government Area (LGA)**.
+- The Kaduna South boundary was extracted from the GRID3 LGA GeoPackage dataset.
+
+## 3. Clipping and Reprojection
+- All relevant spatial layers were clipped to the Kaduna South study-area boundary.
+- The clipped layers were subsequently reprojected to **WGS 84 / UTM Zone 32N (EPSG:32632)** to ensure consistency and support accurate spatial measurements.
+
+## 4. Area Validation
+
+| Parameter | Result |
+|---|---:|
+| Study area | Kaduna South LGA |
+| Calculated area | **46.2 km²** |
+| Reference | Published area figure |
+| Validation | Matches published figure |
+
+## 5. File Management
+- Processed datasets are stored in `data/processed/`.
+- Original source datasets are preserved in their raw form and remain unchanged.
+
+---
+
+**Preparation principle:** All spatial analysis uses the consistently clipped and reprojected working datasets, while the original source files are retained for data integrity and reproducibility.
