@@ -2,7 +2,7 @@
 
 ### 200-Metre School Buffer Map
 
-![200-metre buffer analysis of schools in Kaduna South LGA](Image/Schools_KD_South_Buffer_200m.png)
+![200-metre buffer analysis of schools in Kaduna South LGA](image/Schools-KD-South-Buffer-200m.png)
 
 *Figure 1: 200-metre buffer coverage of schools in Kaduna South LGA.*
 
