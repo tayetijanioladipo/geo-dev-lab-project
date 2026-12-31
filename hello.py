@@ -1,1 +1,1 @@
-print ("My setup works")
+print("My setup works")
